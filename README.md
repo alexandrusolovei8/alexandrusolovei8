@@ -5,7 +5,7 @@
 I build **local-first tools** and **human-centered ML systems** — focused on real-world usability, strict test coverage, and transparent architecture.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-alexandrusolovei8.github.io-111318?style=flat-square&logo=googlechrome&logoColor=white)](https://alexandrusolovei8.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexandru%20Solovei-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandru-solovei-3ba850400)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alexandru%20Solovei-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandru-solovei-popa-3ba850400)
 [![Email](https://img.shields.io/badge/Email-alexandrusolovei8%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:alexandrusolovei8@gmail.com)
 
 ---
