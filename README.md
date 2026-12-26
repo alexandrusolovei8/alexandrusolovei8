@@ -27,7 +27,7 @@ Also exploring applied AI & retrieval systems: **[rag-offline-manuales](https://
 ### Background & International Experience
 
 - **M.Sc. in Computer Science and Technology** — Beihang University (Hangzhou Campus) · *Universitat Politècnica de València (UPV)* (`2026 – Present`, Hangzhou, China)
-- **Full-Stack Developer Intern** — SEIDOR (`Oct 2025 – Mar 2026`, Bilbao, Spain) · Enterprise web, mobile, and cloud/on-premise backend delivery (MUFACE; AWS, Azure, GCP)
+- **Full-Stack Developer Intern** — SEIDOR (`Oct 2025 – Mar 2026`, Bilbao, Spain) · Contributed to MUFACE and enterprise web, mobile, and backend features in Edge Technology Services
 - **B.Sc. in Computer Engineering** — Universidad de Cantabria (`2022 – 2026`, Santander, Spain · GPA `8.46 / 10`) · Thesis: Human-Centered AutoML
 - **Erasmus+ Exchange in Computer Science** — Mälardalen University (`2024 – 2025`, Västerås, Sweden)
 
@@ -38,5 +38,5 @@ Also exploring applied AI & retrieval systems: **[rag-offline-manuales](https://
 - **Languages:** TypeScript · Python · SQL · Java
 - **Frontend & Cross-Platform:** React 19 · Next.js 16 · Angular 21 · React Native (Expo) · Electron · Tailwind CSS · PWA / IndexedDB
 - **Backend, Data & AI:** FastAPI · Node.js (Fastify) · PostgreSQL · Supabase (RLS) · AutoGluon · SHAP · scikit-learn · RAG / LLMs · MCP
-- **Testing & Infra:** Docker · GitHub Actions CI/CD · Vitest · Pytest · Playwright · WCAG / axe · AWS / Azure / GCP
+- **Testing & Infra:** Docker · GitHub Actions CI/CD · Vitest · Pytest · Playwright · WCAG 2.1 AA / axe · AWS Amplify
 - **Spoken Languages:** Spanish *(Native)* · Romanian *(Native)* · English *(C1 Advanced)* · French *(B2)* · Mandarin Chinese *(Learning)*
